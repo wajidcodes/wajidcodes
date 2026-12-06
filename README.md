@@ -161,9 +161,9 @@ Learning journey and practical work from the GenAI and Chatbot Development Cours
 
 | | |
 |---|---|
-| **Public repositories** | 8, including this profile repository |
+| **Public repositories** | 9, including this profile repository |
 | **Main areas** | AI/ML, Computer Vision, Python, Java, Databases |
-| **Featured work** | NeuroScan AI, PulmoScan AI, KidneyScan AI, NovaFlow, iStore, Restaurant Management, Education Research, GenAI Chatbots |
+| **Featured work** | NeuroScan AI, PulmoScan AI, KidneyScan AI, NovaFlow, iStore, Restaurant Management, Education Research, GenAI Chatbots, AI & Data Science Course |
 | **Live portfolio** | [wajidali-portfolio.vercel.app](https://wajidali-portfolio.vercel.app) |
 
 <div align="center">
